@@ -4,32 +4,36 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06111f,50:00bfff,100:06111f&height=3" width="100%" alt="" />
 
-# Mr Zeyker
-**Developer at Zeyker Development**
+## ⬡ About
 
-Web development · Machine learning · Scripting
+**Mr Zeyker** · Developer at **Zeyker Development**
 
-![Web development](https://img.shields.io/badge/Web%20Development-0D9488?style=for-the-badge)
-![Machine learning](https://img.shields.io/badge/Machine%20Learning-0F766E?style=for-the-badge)
-![Scripting](https://img.shields.io/badge/Scripting-155E75?style=for-the-badge)
+<h3 align="center">⬡ &nbsp; WEB &nbsp; ⬡ &nbsp; MACHINE LEARNING &nbsp; ⬡ &nbsp; SCRIPTING &nbsp; ⬡</h3>
 
-## What I work on
-| Web development | Machine learning | Scripting |
-| :--- | :--- | :--- |
-| Web projects and experiences | ML models and experiments | Scripts and tools |
+## ⬡ What I work on
 
+⬡ **Web** — projects and experiences
 
-## Languages & tools
+⬡ **Machine learning** — models and experiments
 
-![JavaScript](https://img.shields.io/badge/JavaScript-20232A?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-20232A?style=for-the-badge&logo=python&logoColor=3776AB) ![Java](https://img.shields.io/badge/Java-20232A?style=for-the-badge&logo=openjdk&logoColor=white) ![R](https://img.shields.io/badge/R-20232A?style=for-the-badge&logo=r&logoColor=276DC3) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-## GitHub at a glance
+⬡ **Scripting** — scripts and tools
 
-![Profile views](https://komarev.com/ghpvc/?username=SilentX404&label=Profile%20views&color=2dd4bf&style=flat-square)
+## ⬡ Languages & tools
+
+![JavaScript](https://img.shields.io/badge/JavaScript-1a1b27?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&logo=python&logoColor=3776AB) ![Java](https://img.shields.io/badge/Java-1a1b27?style=for-the-badge) ![R](https://img.shields.io/badge/R-1a1b27?style=for-the-badge&logo=r&logoColor=276DC3) ![React](https://img.shields.io/badge/React-1a1b27?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+## ⬡ GitHub dashboard
+
+<div align="center">
+  
+  ![GitHub stats dashboard](https://stats.pphat.top/stats?username=SilentX404&theme=tokyonight&avatar_mode=radar)
 
 ![GitHub streak](https://streak-stats.demolab.com?user=SilentX404&theme=tokyonight&hide_border=true)
 
-![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=SilentX404&theme=tokyo-night&hide_border=true)
+</div>
 
-## Featured project
+## ⬡ Featured project
 
 [Welcome-Bot](https://github.com/SilentX404/Welcome-Bot)
+
+![Profile views](https://komarev.com/ghpvc/?username=SilentX404&label=Profile%20views&color=7aa2f7&style=flat-square)

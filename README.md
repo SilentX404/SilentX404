@@ -19,7 +19,7 @@
 
 ## ⬡ Languages & tools
 
-![Languages and tools](https://icon-marquee.giann.dev/v1/marquee?i=js,python,java,r,react,css,rust,lua,html,csharp,ts&width=1000)
+![Languages and tools](https://icon-marquee.giann.dev/v1/marquee?i=js,python,java,r,react,css,rust,lua,html,csharp,ts,tensorflow,pytorch,scikitlearn,jupyter&width=1000)
 
 ## ⬡ GitHub dashboard
 

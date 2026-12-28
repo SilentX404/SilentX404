@@ -22,3 +22,14 @@ Web development · Machine learning · Scripting
 ## Languages & tools
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-20232A?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-20232A?style=for-the-badge&logo=python&logoColor=3776AB) ![Java](https://img.shields.io/badge/Java-20232A?style=for-the-badge&logo=openjdk&logoColor=white) ![R](https://img.shields.io/badge/R-20232A?style=for-the-badge&logo=r&logoColor=276DC3) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+## GitHub at a glance
+
+![Profile views](https://komarev.com/ghpvc/?username=SilentX404&label=Profile%20views&color=2dd4bf&style=flat-square)
+
+![GitHub streak](https://streak-stats.demolab.com?user=SilentX404&theme=tokyonight&hide_border=true)
+
+![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=SilentX404&theme=tokyo-night&hide_border=true)
+
+## Featured project
+
+[Welcome-Bot](https://github.com/SilentX404/Welcome-Bot)

@@ -1,24 +1,18 @@
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:06111f,50:12475b,100:06111f&height=220&section=header&text=MR%20ZEYKER&fontSize=55&fontColor=e8ffff&fontAlignY=38&desc=Developer%20%7C%20Zeyker%20Development&descSize=18&descAlignY=58&animation=fadeIn&stroke=00d9e8&strokeWidth=1" alt="Mr Zeyker - Developer at Zeyker Development" /></p>
+![Mr Zeyker](https://readme-typing-svg.demolab.com?font=Pacifico&size=60&duration=1&pause=1000000&color=ACF9FA&background=0C1D29&center=true&vCenter=true&width=1000&height=160&repeat=false&lines=Mr+Zeyker)
 
+**Developer ⬡ Zeyker Development**
 
+## ⬡ About me
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06111f,50:00bfff,100:06111f&height=3" width="100%" alt="" />
-
-## ⬡ About
-
-I am **Mr Zeyker**, a developer at **Zeyker Development** with four years of experience. My work includes web projects, machine learning and scripting.
-
-I am currently pursuing a bachelor's degree in IT, focused on AI and machine learning, through **ICBT** and **Cardiff Metropolitan University**. I completed a higher diploma in Computer and Software Engineering.
-
-<h3 align="center">⬡ &nbsp; WEB &nbsp; ⬡ &nbsp; MACHINE LEARNING &nbsp; ⬡ &nbsp; SCRIPTING &nbsp; ⬡</h3>
+| ⬡ Developer | ⬡ Education |
+| :--- | :--- |
+| I am Mr Zeyker, a developer at Zeyker Development with four years of experience. My work includes web projects, machine learning and scripting. | I am currently pursuing a bachelor's degree in IT, focused on AI and machine learning, through ICBT and Cardiff Metropolitan University. I completed a higher diploma in Computer and Software Engineering. |
 
 ## ⬡ What I work on
 
-⬡ **Web** — projects and experiences
-
-⬡ **Machine learning** — models and experiments
-
-⬡ **Scripting** — scripts and tools
+| ⬡ WEB | ⬡ MACHINE LEARNING | ⬡ SCRIPTING |
+| :---: | :---: | :---: |
+| Web projects and experiences | Machine learning models and experiments | Scripts and development tools |
 
 ## ⬡ Languages & tools
 

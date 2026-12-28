@@ -14,10 +14,12 @@
 - Web projects and experiences
 - Machine learning models and experiments
 - Scripts and development tools
+- FiveM scripts and tools
+- 3D modelling
 
 ## ⬡ Languages & tools
 
-![Languages and tools](https://icon-marquee.giann.dev/v1/marquee?i=js,python,java,r,react,css&width=700)
+![Languages and tools](https://icon-marquee.giann.dev/v1/marquee?i=js,python,java,r,react,css,rust,lua,html,csharp,ts&width=1000)
 
 ## ⬡ GitHub dashboard
 

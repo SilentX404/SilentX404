@@ -1,12 +1,14 @@
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:06111f,50:0b3457,100:06111f&height=180&section=header&text=MR%20ZEYKER&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Zeyker%20Development&descSize=18&descAlignY=62" alt="Mr Zeyker - Developer at Zeyker Development" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:06111f,50:12475b,100:06111f&height=220&section=header&text=MR%20ZEYKER&fontSize=55&fontColor=e8ffff&fontAlignY=38&desc=Developer%20%7C%20Zeyker%20Development&descSize=18&descAlignY=58&animation=fadeIn&stroke=00d9e8&strokeWidth=1" alt="Mr Zeyker - Developer at Zeyker Development" /></p>
 
-<p align="center"><img src="https://user-images.githubusercontent.com/74038190/212747903-e9bdf048-2dc8-41f9-b973-0e72ff07bfba.gif" width="400" alt="Anime-style developer at a computer" /></p>
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06111f,50:00bfff,100:06111f&height=3" width="100%" alt="" />
 
 ## ⬡ About
 
-**Mr Zeyker** · Developer at **Zeyker Development**
+I am **Mr Zeyker**, a developer at **Zeyker Development** with four years of experience. My work includes web projects, machine learning and scripting.
+
+I am currently pursuing a bachelor's degree in IT, focused on AI and machine learning, through **ICBT** and **Cardiff Metropolitan University**. I completed a higher diploma in Computer and Software Engineering.
 
 <h3 align="center">⬡ &nbsp; WEB &nbsp; ⬡ &nbsp; MACHINE LEARNING &nbsp; ⬡ &nbsp; SCRIPTING &nbsp; ⬡</h3>
 

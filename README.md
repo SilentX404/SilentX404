@@ -1,6 +1,6 @@
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:06111f,50:0b3457,100:06111f&height=180&section=header&text=MR%20ZEYKER&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Zeyker%20Development&descSize=18&descAlignY=62" alt="Mr Zeyker - Developer at Zeyker Development" /></p>
 
-![Anime-style developer at a computer](https://user-images.githubusercontent.com/74038190/212747903-e9bdf048-2dc8-41f9-b973-0e72ff07bfba.gif)
+<p align="center"><img src="https://user-images.githubusercontent.com/74038190/212747903-e9bdf048-2dc8-41f9-b973-0e72ff07bfba.gif" width="400" alt="Anime-style developer at a computer" /></p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06111f,50:00bfff,100:06111f&height=3" width="100%" alt="" />
 
